@@ -1,0 +1,68 @@
+{
+ "dataSource":[
+
+  {
+   "id":0,
+   "name":"05-Jan-2026 | Riya Verma",
+   "name2":"Google Calendar is the best app",
+   "name3":"for time management",
+   "parentId":null,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":1,
+   "name":"05-Jan-2026 | Ridhi Aneja",
+   "name2":"Excellent integration with Google Apps",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":2,
+   "name":"05-Jan-2026 | Monika Jain",
+   "name2":"Too basic for advanced planning",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":3,
+   "name":"05-Jan-2026 | Anjali Bansal",
+   "name2":"Color coding improves organization",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":4,
+   "name":"05-Jan-2026 | Neetu Soni",
+   "name2":"Limited customization",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":5,
+   "name":"05-Jan-2026 | Manishika Gupta",
+   "name2":"Free and reliable",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":6,
+   "name":"05-Jan-2026 | Ridhi Aneja",
+   "name2":"Helps build a daily routine",
+   "name3":"",
+   "parentId":2,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  }
+
+ ]
+}

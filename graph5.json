@@ -1,0 +1,95 @@
+{
+ "dataSource":[
+
+  {
+   "id":0,
+   "name":"06-Mar-2026 | Riya Verma",
+   "name2":"Apple Vision Pro is the best",
+   "name3":"technology for spatial computing",
+   "parentId":null,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":1,
+   "name":"06-Mar-2026 | Anjali Bansal",
+   "name2":"Strong Apple Ecosystem Integration",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":2,
+   "name":"06-Mar-2026 | Manishika Gupta",
+   "name2":"Extremely High Price",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":3,
+   "name":"06-Mar-2026 | Ridhi Aneja",
+   "name2":"Unique Eye and Hand Control",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":4,
+   "name":"06-Mar-2026 | Monika Jain",
+   "name2":"High-Quality Display Technology",
+   "name3":"",
+   "parentId":0,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":5,
+   "name":"06-Mar-2026 | Neetu Soni",
+   "name2":"Heavy and not comfortable",
+   "name3":"for long use",
+   "parentId":1,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":6,
+   "name":"06-Mar-2026 | Manishika Gupta",
+   "name2":"Limited App Ecosystem",
+   "name3":"",
+   "parentId":1,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":7,
+   "name":"06-Mar-2026 | Anjali Bansal",
+   "name2":"Strong Brand Trust",
+   "name3":"and innovation",
+   "parentId":5,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":8,
+   "name":"06-Mar-2026 | Monika Jain",
+   "name2":"Powerful Apple Silicon Performance",
+   "name3":"",
+   "parentId":2,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  },
+
+  {
+   "id":9,
+   "name":"06-Mar-2026 | Neetu Soni",
+   "name2":"Battery Limitations",
+   "name3":"",
+   "parentId":3,
+   "avatar":"/assets-new/img/user-placeholder-icon.svg"
+  }
+
+ ]
+}

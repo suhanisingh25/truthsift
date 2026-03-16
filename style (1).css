@@ -1,0 +1,145 @@
+body{
+font-family: Arial, sans-serif;
+background:#f5f5f5;
+margin:0;
+}
+
+h2{
+margin:20px;
+}
+
+#tree-container{
+width:100%;
+overflow:hidden;
+padding:40px 0;
+display:flex;
+justify-content:center;
+}
+/* Tree layout */
+
+.tf-tree li{
+text-align:center;
+outline:none;
+padding:10px 20px;
+}
+
+/* spacing between levels */
+
+.tf-tree li ul{
+margin-top:40px;
+}
+
+.tf-tree li .tf-nc{
+display:inline-block;
+padding:0;
+border:none;
+background:none;
+box-shadow:none;
+}
+
+/* Node card */
+
+.node-card{
+display:flex;
+align-items:stretch;
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+overflow:hidden;
+height:88px;
+position:relative;
+}
+/* Argument band */
+
+.node-band{
+color:white;
+font-weight:600;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:0 14px;
+font-size:13px;
+min-width:42px;
+}
+
+/* Root */
+
+.node-band.tr{
+background:#0d3c5f;
+}
+
+/* Supporting argument */
+
+.node-band.te{
+background:#1e9e55;
+}
+
+/* Rebuttal argument */
+
+.node-band.re{
+background:#c0392b;
+}
+
+/* Node content */
+.node-content{
+display:flex;
+align-items:center;
+padding:18px 16px;
+gap:12px;
+min-width:280px;
+}
+
+.node-avatar img{
+width:36px;
+height:36px;
+border-radius:50%;
+background:#eee;
+margin-right:2px;
+}
+.node-text{
+flex:1;
+text-align:left;
+}
+.node-title{
+font-weight:600;
+font-size:13px;
+color:#1a1a1a;
+margin-bottom:4px;
+line-height:1.45;
+}
+.node-meta{
+font-size:11px;
+color:#777;
+display:flex;
+align-items:center;
+}
+
+.node-actions{
+display:flex;
+gap:6px;
+margin-left:auto;
+align-items:center;
+}
+/* Buttons */
+
+.icon-btn {
+    width: 32px;
+    height: 32px;
+    background: #ffffff;   /* Pure white background */
+    border-radius: 50%;    /* Makes it a circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;       /* Size of the icon inside */
+    color: #0056b3;        /* The specific blue color */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* Floating shadow effect */
+    border: none;
+    transition: transform 0.2s ease;
+    margin-left: 5px;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+    background: #f8f9fa;
+}

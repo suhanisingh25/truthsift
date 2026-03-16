@@ -1,0 +1,77 @@
+{
+"dataSource":[
+
+{
+"id":0,
+"name":"06-Mar-2026 | Riya Verma",
+"name2":"Meta Quest 3 is the best",
+"name3":"technology for spatial computing",
+"parentId":null,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":1,
+"name":"06-Mar-2026 | Anjali Bansal",
+"name2":"Limited Battery Life",
+"name3":"",
+"parentId":0,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":2,
+"name":"06-Mar-2026 | Manishika Gupta",
+"name2":"Comfortable and Lightweight Design",
+"name3":"",
+"parentId":0,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":3,
+"name":"06-Mar-2026 | Ridhi Aneja",
+"name2":"Powerful Hardware for Immersive",
+"name3":"Experiences",
+"parentId":0,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":4,
+"name":"06-Mar-2026 | Neetu Soni",
+"name2":"Rapid Competition from Other XR",
+"name3":"Devices",
+"parentId":0,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":5,
+"name":"06-Mar-2026 | Anjali Bansal",
+"name2":"Hardware Limitations for Complex",
+"name3":"Spatial Tasks",
+"parentId":3,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":6,
+"name":"06-Mar-2026 | Manishika Gupta",
+"name2":"Growing Developer Support",
+"name3":"",
+"parentId":5,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+},
+
+{
+"id":7,
+"name":"06-Mar-2026 | Monika Jain",
+"name2":"Large Library of Apps and Games",
+"name3":"",
+"parentId":4,
+"avatar":"/assets-new/img/user-placeholder-icon.svg"
+}
+
+]
+}
